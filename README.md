@@ -24,8 +24,6 @@ The work documented in this repository includes:
 - Image quality auditing.
 - Final dataset packaging and documentation.
 
-CNN model training and evaluation are handled separately by the modeling team.
-
 ## Final Dataset Summary
 
 | Category | Number of Images |
