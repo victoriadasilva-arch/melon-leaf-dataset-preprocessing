@@ -287,7 +287,6 @@ Melon_CNN_Dataset/
 │   ├── HEALTHY/
 │   └── ABNORMAL/
 │
-├── cnn_dataset_manifest.csv
 └── DATASET_README.txt
 ```
 ---
