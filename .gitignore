@@ -214,6 +214,23 @@ tempCodeRunnerFile.py
 # PyPI configuration file
 .pypirc
 
+# Project-specific temporary files
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local dataset and generated outputs
+Melon_CNN_Dataset/
+review_contact_sheets/
+duplicate_report.csv
+duplicate_report_v2.csv
+duplicate_group_audit.csv
+duplicate_groups_need_review.csv
+label_conflict_details.csv
+duplicate_conflict_resolution.csv
+final_validation_summary.csv
 # Marimo
 marimo/_static/
 marimo/_lsp/
