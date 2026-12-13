@@ -290,18 +290,6 @@ Melon_CNN_Dataset/
 ├── cnn_dataset_manifest.csv
 └── DATASET_README.txt
 ```
-
-A dataset manifest was also generated to record the following information for each image:
-
-- Dataset split.
-- Standardized label.
-- Image filename.
-- Relative path within the final dataset.
-- Original source image path.
-- Label source.
-
-The manifest contains 1,513 image records and can be used for dataset traceability.
-
 ---
 
 ## 13. Limitations and Considerations
