@@ -128,15 +128,14 @@ Duplicate detection was performed using the SHA256 hashing algorithm.
 
 SHA256 generates a hash value for each image file. Files with identical SHA256 hash values were identified as exact duplicates.
 
-The duplicate detection process produced the following results:
+The initial integrity check confirmed that all 1,875 collected images could be opened. The subsequent duplicate analysis processed the collected images and produced the following results:
 
 | Metric | Result |
 |---|---:|
-| Total images scanned | 1,875 |
-| Successfully opened images | 1,875 |
+| Images processed in duplicate analysis | 1,875 |
+| Unique images by exact hash | 1,519 |
 | Exact duplicate groups | 231 |
 | Additional duplicate copies | 356 |
-| Unique images by exact hash | 1,519 |
 | Groups with label conflicts | 23 |
 | Groups appearing across multiple splits | 79 |
 
@@ -159,7 +158,7 @@ The corresponding Roboflow Plant copies were retained as the representative imag
 
 This decision was applied only to the identified duplicate groups. The OK label from Roboflow Melon X was not globally converted into HEALTHY because its meaning was not sufficiently established.
 
-The original source images were preserved.
+The original source images were preserved. Conflict resolution was recorded in a separate report without deleting or modifying the original files.
 
 ---
 
@@ -204,6 +203,8 @@ Stratification was used to maintain the class distribution across the three subs
 | Validation | 71 | 80 | 151 |
 | Testing | 72 | 80 | 152 |
 | **Total** | **712** | **801** | **1,513** |
+
+Before splitting, exact duplicate images were consolidated so that only one representative image from each duplicate group was retained. The dataset was then randomly divided into training, validation, and testing subsets using stratified sampling. This helps prevent identical image files from appearing across different subsets.
 
 The resulting dataset is organized into separate directories for each split and class.
 
@@ -327,7 +328,7 @@ Several limitations should be considered when using the prepared dataset:
 
 The dataset preparation workflow successfully consolidated five publicly available melon image datasets into a structured binary image classification dataset.
 
-Starting from 1,875 collected images, the process included label standardization, manual review, exact duplicate detection, conflict resolution, deduplication, stratified splitting, integrity validation, and dataset packaging.
+Starting from 1,875 collected images, the process included label standardization, manual review, exact duplicate detection, conflict resolution, deduplication, stratified splitting, integrity validation, quality auditing, and dataset packaging.
 
 The final dataset contains 1,513 images:
 
