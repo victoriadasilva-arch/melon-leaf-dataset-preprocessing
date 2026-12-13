@@ -6,7 +6,7 @@
 
 This repository documents the collection, preprocessing, validation, and preparation of melon leaf image datasets for the project *Rule Based System of Health Monitoring Melon Plants*.
 
-The dataset preparation process focuses on organizing melon leaf images into two main categories: HEALTHY and ABNORMAL.
+The dataset preparation process focuses on organizing melon leaf images into two main categories: **HEALTHY** and **ABNORMAL**.
 
 The prepared image dataset is intended to support the image classification component of the overall plant health monitoring system.
 
@@ -52,8 +52,7 @@ melon-leaf-dataset-preprocessing/
 │
 └── docs/
     ├── preprocessing_report.md
-    ├── reports/
-    │   └── README.md
+    ├── dataset_sources.md
     └── scripts/
         └── README.md
 ```
@@ -61,11 +60,11 @@ melon-leaf-dataset-preprocessing/
 ## Documentation
 
 - [Preprocessing Report](docs/preprocessing_report.md)
+- [Dataset Sources and Licensing](docs/dataset_sources.md)
 - [Scripts Documentation](docs/scripts/README.md)
-- [Reports Documentation](docs/reports/README.md)
 
 ## Notes
 
 The final dataset was prepared through label standardization, manual review, exact duplicate removal, dataset splitting, and file integrity validation.
 
-The dataset contains images from multiple sources. Source attribution and licensing requirements should be respected when using or redistributing the data.
+The dataset contains images collected from multiple sources. Source attribution and licensing requirements should be respected when using or redistributing the data.
