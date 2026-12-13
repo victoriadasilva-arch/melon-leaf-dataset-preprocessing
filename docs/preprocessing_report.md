@@ -8,8 +8,6 @@ The image dataset preparation aims to organize melon leaf images into two main c
 
 The preprocessing workflow focuses on improving dataset consistency, reducing exact duplicate images, standardizing labels, and preparing structured training, validation, and testing directories.
 
-CNN model training and evaluation are outside the scope of this preprocessing work and will be handled by the modeling team.
-
 ---
 
 ## 2. Dataset Collection
